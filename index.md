@@ -7,11 +7,11 @@
 | 1 | Отплытие | @OneTells | готово |
 | 2 | Шторм | @wedyza | — |
 | 3 | Остров | @tmakotoii | готово |
-| 4 | Порт и таможня | @kirazilts-code | — |
+| 4 | Порт и таможня | @kirazilts-code | готово |
 | 5 | Бунт | @vafle228 | — |
 | 6 | Погоня | @bugaggga | готово |
 | 5 | Бунт | @vafle228 | готово |
 | 6 | Погоня | @bugaggga | — |
-| 7 | Клад | @IOMOIO-hub | — |
+| 7 | Клад | @IOMOIO-hub | готово |
 | 8 | Дележ | @polya-krupina | — |
 | 9 | Возвращение | @AMekhrza | — |
