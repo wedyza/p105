@@ -9,5 +9,5 @@
 | 5 | Бунт | @vafle228 | — |
 | 6 | Погоня | @bugaggga | — |
 | 7 | Клад | @IOMOIO-hub | — |
-| 8 | Дележ | @polya-krupina | — |
+| 8 | Дележ | @polya-krupina | готово |
 | 9 | Возвращение | @AMekhrza | — |
