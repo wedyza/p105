@@ -8,7 +8,7 @@
 | 2 | Шторм | @wedyza | — |
 | 3 | Остров | @tmakotoii | готово |
 | 4 | Порт и таможня | @kirazilts-code | — |
-| 5 | Бунт | @vafle228 | — |
+| 5 | Бунт | @vafle228 | готово |
 | 6 | Погоня | @bugaggga | — |
 | 7 | Клад | @IOMOIO-hub | — |
 | 8 | Дележ | @polya-krupina | — |
