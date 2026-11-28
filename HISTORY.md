@@ -11,7 +11,7 @@
 - [ ] rebase: <old> → <new>
 - [x] PR + review: https://github.com/wedyza/p105/pull/2 (changes requested → approved)
 - [x] cherry-pick / backport: https://github.com/wedyza/p105/pull/12 (`781c55a` → `8db635f`)
-- [ ] тег v0.4 и release notes — release notes: https://github.com/wedyza/p105/pull/13, тег ещё не поставлен
+- [x] тег v0.4 и release notes: тег `v0.4` → `689b65e`, release notes — https://github.com/wedyza/p105/pull/13
 - [x] TBD-шаг: короткая ветка, сразу в main — `343d2dd` (`fix/s6-shares`, merge `9666b7a`)
 - [x] GitFlow-шаг: release-ветка + backport — https://github.com/wedyza/p105/pull/12
 
@@ -91,7 +91,7 @@ gitGraph
   branch docs/release-notes-v0.4
   commit id: "2b2b49a release notes"
   checkout main
-  merge docs/release-notes-v0.4 id: "689b65e (#13)"
+  merge docs/release-notes-v0.4 id: "689b65e (#13)" tag: "v0.4"
   checkout release/v0.3
   branch backport/v03-domain
   cherry-pick id: "781c55a v0.3.md"
