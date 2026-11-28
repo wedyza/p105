@@ -5,7 +5,7 @@
 | 1 | Отплытие | @OneTells | — |
 | 2 | Шторм | @wedyza | — |
 | 3 | Остров | @tmakotoii | — |
-| 4 | Порт и таможня | @kirazilts-code | — |
+| 4 | Порт и таможня | @kirazilts-code | готово |
 | 5 | Бунт | @vafle228 | — |
 | 6 | Погоня | @bugaggga | — |
 | 7 | Клад | @IOMOIO-hub | готово |
