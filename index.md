@@ -8,6 +8,6 @@
 | 4 | Порт и таможня | @kirazilts-code | — |
 | 5 | Бунт | @vafle228 | — |
 | 6 | Погоня | @bugaggga | — |
-| 7 | Клад | @IOMOIO-hub | — |
+| 7 | Клад | @IOMOIO-hub | готово |
 | 8 | Дележ | @polya-krupina | — |
 | 9 | Возвращение | @AMekhrza | — |
