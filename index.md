@@ -7,7 +7,7 @@
 | 3 | Остров | @tmakotoii | — |
 | 4 | Порт и таможня | @kirazilts-code | — |
 | 5 | Бунт | @vafle228 | — |
-| 6 | Погоня | @bugaggga | — |
+| 6 | Погоня | @bugaggga | готово |
 | 7 | Клад | @IOMOIO-hub | — |
 | 8 | Дележ | @polya-krupina | — |
 | 9 | Возвращение | @AMekhrza | — |
